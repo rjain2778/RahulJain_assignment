@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/kafka_replication" />
+        <option name="gradleJvm" value="#JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/kafka_replication" />
+            <option value="$PROJECT_DIR$/kafka_replication/clients" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/api" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/basic-auth-extension" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/file" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/json" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/mirror" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/mirror-client" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/runtime" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/test-plugins" />
+            <option value="$PROJECT_DIR$/kafka_replication/connect/transforms" />
+            <option value="$PROJECT_DIR$/kafka_replication/coordinator-common" />
+            <option value="$PROJECT_DIR$/kafka_replication/core" />
+            <option value="$PROJECT_DIR$/kafka_replication/examples" />
+            <option value="$PROJECT_DIR$/kafka_replication/generator" />
+            <option value="$PROJECT_DIR$/kafka_replication/group-coordinator" />
+            <option value="$PROJECT_DIR$/kafka_replication/group-coordinator/group-coordinator-api" />
+            <option value="$PROJECT_DIR$/kafka_replication/jmh-benchmarks" />
+            <option value="$PROJECT_DIR$/kafka_replication/metadata" />
+            <option value="$PROJECT_DIR$/kafka_replication/raft" />
+            <option value="$PROJECT_DIR$/kafka_replication/server" />
+            <option value="$PROJECT_DIR$/kafka_replication/server-common" />
+            <option value="$PROJECT_DIR$/kafka_replication/share-coordinator" />
+            <option value="$PROJECT_DIR$/kafka_replication/shell" />
+            <option value="$PROJECT_DIR$/kafka_replication/storage" />
+            <option value="$PROJECT_DIR$/kafka_replication/storage/api" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/examples" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/integration-tests" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/streams-scala" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/test-utils" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-0110" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-10" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-11" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-20" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-21" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-22" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-23" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-24" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-25" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-26" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-27" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-28" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-30" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-31" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-32" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-33" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-34" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-35" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-36" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-37" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-38" />
+            <option value="$PROJECT_DIR$/kafka_replication/streams/upgrade-system-tests-39" />
+            <option value="$PROJECT_DIR$/kafka_replication/test-common" />
+            <option value="$PROJECT_DIR$/kafka_replication/test-common/test-common-internal-api" />
+            <option value="$PROJECT_DIR$/kafka_replication/test-common/test-common-runtime" />
+            <option value="$PROJECT_DIR$/kafka_replication/test-common/test-common-util" />
+            <option value="$PROJECT_DIR$/kafka_replication/tools" />
+            <option value="$PROJECT_DIR$/kafka_replication/tools/tools-api" />
+            <option value="$PROJECT_DIR$/kafka_replication/transaction-coordinator" />
+            <option value="$PROJECT_DIR$/kafka_replication/trogdor" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

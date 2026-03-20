@@ -1,0 +1,3 @@
+com\replication\producer\CommitLogProducer.class
+com\replication\producer\Event$EventValue.class
+com\replication\producer\Event.class

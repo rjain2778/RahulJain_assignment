@@ -1,0 +1,29 @@
+FROM apache/kafka:4.0.0
+
+# ---------------------------------------------------------------------------
+# Copy the modified MM2 jar.
+#
+# To find the exact jar name in the base image, run:
+#   docker run --rm apache/kafka:4.0.0 ls /opt/kafka/libs/ | grep mirror
+#
+# In apache/kafka:4.0.0 the mirror connector jar is named:
+#   connect-mirror-4.0.0.jar
+#
+# Uncomment the COPY line below once you have built the modified jar with:
+#   ./gradlew :connect:mirror:jar -x test
+# and copied the output to this directory as kafka-mm2-modified.jar
+# ---------------------------------------------------------------------------
+
+COPY kafka-mm2-modified.jar /opt/kafka/libs/connect-mirror-4.0.0.jar
+
+# ---------------------------------------------------------------------------
+# Copy MM2 configuration
+# ---------------------------------------------------------------------------
+COPY mm2.properties /opt/kafka/config/mm2.properties
+
+# ---------------------------------------------------------------------------
+# Start MirrorMaker 2.
+# connect-mirror-maker.sh reads the properties file and starts the
+# MirrorSourceConnector, MirrorCheckpointConnector, and MirrorHeartbeatConnector.
+# ---------------------------------------------------------------------------
+CMD ["/opt/kafka/bin/connect-mirror-maker.sh", "/opt/kafka/config/mm2.properties"]
